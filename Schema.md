@@ -33,6 +33,7 @@ PlaylistSongs:
 | song_id     | integer   | not null              |
 
 Followers:
+
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |

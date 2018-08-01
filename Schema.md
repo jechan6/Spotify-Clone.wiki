@@ -39,4 +39,4 @@ Followers:
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | playlist_id | integer   | not null              |
-| song_id     | integer   | not null              |
+| user_id     | integer   | not null              |

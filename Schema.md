@@ -16,7 +16,7 @@ Song:
 |----------------|-----------|-----------------------|
 | id             | integer   | not null, primary key |
 | title          | string    | not null              |
-| artist_id      | string    | not null              |
+| artist         | string    | not null              |
 
 Playlist:
 

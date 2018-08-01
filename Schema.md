@@ -12,10 +12,11 @@ Index: username, session_token, unique
 
 Song:
 
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| title       | string    | not null              |
+| column name    | data type | details               |
+|----------------|-----------|-----------------------|
+| id             | integer   | not null, primary key |
+| title          | string    | not null              |
+| artist_id      | string    | not null              |
 
 Playlist:
 

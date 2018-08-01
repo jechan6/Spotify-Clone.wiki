@@ -7,6 +7,7 @@ Users:
 | img_url         | string    | not null              |
 | password_digest | string    | not null              |
 | session_token   | string    | not null, unique      |
+
 Index: username, session_token, unique
 
 Song:

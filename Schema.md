@@ -21,15 +21,23 @@ Song:
 | album_id       | integer   | null,indexed          |
 | song_url       | string    | not null              |
 
-Song:
+Albums:
 
 | column name    | data type | details               |
 |----------------|-----------|-----------------------|
 | id             | integer   | not null, primary key |
 | title          | string    | not null              |
 | artist_id      | string    | not null              |
-| album_id       | integer   | null,indexed          |
-| song_url       | string    | not null              |
+| year           | integer   | null,indexed          |
+| image_url      | string    | not null              |
+
+FavoriteAlbums:
+
+| column name    | data type | details               |
+|----------------|-----------|-----------------------|
+| id             | integer   | not null, primary key |
+| user_id        | integer   | not null  indexed     |
+| album_id       | integer   | not null, indexed     |
 
 Artists:
 

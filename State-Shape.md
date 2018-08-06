@@ -5,12 +5,14 @@
       1: {
         id: 1,
         username: "jeff_chan"
-        img_url: "google.com"
+        img_url: "google.com",
+        playlist_ids: [1,2]
       },
       2: {
         id: 2,
         username: "chan"
-        img_url: "imgur.com"
+        img_url: "imgur.com",
+        playlist_ids: [1,2]
       }
     },
     songs: {

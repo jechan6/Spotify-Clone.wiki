@@ -7,14 +7,16 @@
         username: "jeff_chan"
         img_url: "google.com",
         playlist_ids: [1,2],
-        favorite_albums: [1,2]
+        favorite_albums: [1,2],
+        favorite_artists: [1]
       },
       2: {
         id: 2,
         username: "chan"
         img_url: "imgur.com",
         playlist_ids: [1,2],
-        favorite_albums: []
+        favorite_albums: [],
+        favorite_artists: [1]
       }
     },
     songs: {

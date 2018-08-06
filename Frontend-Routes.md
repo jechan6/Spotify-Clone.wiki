@@ -8,8 +8,8 @@
 The following routes, defined in App, will render components between NavBar and SongPlayingBar.
 ## Routes
 
-+ /
- - Splash
+* /
+ * Splash
 + /login
  - SessionForm
 + /signup

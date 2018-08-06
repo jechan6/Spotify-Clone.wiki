@@ -17,6 +17,15 @@ Song:
 | id             | integer   | not null, primary key |
 | title          | string    | not null              |
 | artist         | string    | not null              |
+| album_id       | integer   | null                  |
+
+Albums:
+
+| column name    | data type | details               |
+|----------------|-----------|-----------------------|
+| id             | integer   | not null, primary key |
+| title          | string    | not null              |
+| artist         | string    | not null              |
 
 Playlist:
 

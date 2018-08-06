@@ -1,4 +1,4 @@
-## h2 Users:
+# Users:
 
 | column name     | data type | details               |
 |-----------------|-----------|-----------------------|

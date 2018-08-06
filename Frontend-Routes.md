@@ -21,23 +21,23 @@ The following routes, defined in App, will render components between NavBar and 
   - GenreIndex
     + GenreIndexItem
 + /browse/genres/newreleases
- - NewReleaseIndex
-   + NewReleaseIndexItem
+  - NewReleaseIndex
+    + NewReleaseIndexItem
 + /collection/playlist
- - UserPlaylist Index
-   +PlaylistItems
+  - UserPlaylist Index
+    +PlaylistItems
 + /collection/tracks
- - UserSongsIndex
-   +UserSongsItems
+  - UserSongsIndex
+    +UserSongsItems
 + /collection/albums
- - UserAlbumsIndex
-   +UserAlbumsItems
+  - UserAlbumsIndex
+    +UserAlbumsItems
 + /collection/artists
- - UserArtistIndex
-   +UserArtistItems
+  - UserArtistIndex
+    +UserArtistItems
 + /search
- - SearchIndex
+  - SearchIndex
 + /search/results
- - SearchResultsIndex
-   + SearchResultItem
+  - SearchResultsIndex
+    + SearchResultItem
   

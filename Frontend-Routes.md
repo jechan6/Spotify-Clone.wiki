@@ -9,17 +9,17 @@ The following routes, defined in App, will render components between NavBar and 
 ## Routes
 
 * /
- * Splash
+  * Splash
 + /login
- - SessionForm
+  - SessionForm
 + /signup
- - SessionForm
+  - SessionForm
 + /browse/featured
- - FeatureIndex
-   + FeatureIndexItem
+  - FeatureIndex
+    + FeatureIndexItem
 + /browse/genres
- - GenreIndex
-   + GenreIndexItem
+  - GenreIndex
+    + GenreIndexItem
 + /browse/genres/newreleases
  - NewReleaseIndex
    + NewReleaseIndexItem

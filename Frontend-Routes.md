@@ -8,7 +8,7 @@
 The following routes, defined in App, will render components between NavBar and SongPlayingBar.
 ## Routes
 
-* <span style="color:yellow"> * root * </span>
+* /browse
   * Splash
 + /login
   - SessionForm

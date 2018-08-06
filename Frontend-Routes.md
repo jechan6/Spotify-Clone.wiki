@@ -8,47 +8,36 @@
 The following routes, defined in App, will render components between NavBar and SongPlayingBar.
 ## Routes
 
-* /browse
-  * Splash
-
-+ /login
+* `/browse`
+  - Splash
++ /`login`
   - SessionForm
-
-+ /signup
++ `/signup`
   - SessionForm
-
-+ /browse/featured
++ `/browse/featured`
   - FeatureIndex
     + FeatureIndexItem
-
-+ /browse/genres
++ `/browse/genres`
   - GenreIndex
     + GenreIndexItem
-
-+ /browse/genres/newreleases
++ `/browse/genres/newreleases`
   - NewReleaseIndex
     + NewReleaseIndexItem
-
-+ /collection/playlist
++ `/collection/playlist`
   - UserPlaylist Index
     +PlaylistItems
-
-+ /collection/tracks
++ `/collection/tracks`
   - UserSongsIndex
     +UserSongsItems
-
-+ /collection/albums
++ `/collection/albums`
   - UserAlbumsIndex
     +UserAlbumsItems
-
-+ /collection/artists
++ `/collection/artists`
   - UserArtistIndex
     +UserArtistItems
-
-+ /search
++ `/search`
   - SearchIndex
-
-+ /search/results
++ `/search/results`
   - SearchResultsIndex
     + SearchResultItem
   

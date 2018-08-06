@@ -39,6 +39,15 @@ Index: username, session_token, unique
 | user_id        | integer   | not null  indexed     |
 | album_id       | integer   | not null, indexed     |
 
+
+# FavoriteArtists:
+
+| column name    | data type | details               |
+|----------------|-----------|-----------------------|
+| id             | integer   | not null, primary key |
+| user_id        | integer   | not null  indexed     |
+| artist_id      | integer   | not null, indexed     |
+
 # Artists:
 
 | column name    | data type | details               |

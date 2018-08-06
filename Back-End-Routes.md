@@ -2,5 +2,5 @@
 + GET / StaticPagesController #root
 
 ## API EndPoints 
-`###users`
+###`users`
  + `GET /api/users`

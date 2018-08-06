@@ -6,7 +6,8 @@
         id: 1,
         username: "jeff_chan"
         img_url: "google.com",
-        playlist_ids: [1,2]
+        playlist_ids: [1,2],
+        favorite_albums: [1,2]
       },
       2: {
         id: 2,
@@ -38,37 +39,20 @@
     playlist: {
       1: {
         id: 1,
-        title: "Drake Jams"
+        title: "Drake Jams",
+        creator: "Jeffrey Chan",
+        song_ids: [1,2,3],
+        followers: [1,2]
       },
       2: {
         id: 2,
-        title: "Feel Good Music"
+        title: "Feel Good Music",
+        creator: "Bob Smith",
+        song_ids: [1,2,3],
+        followers: [1,2]
       }
     },
-    playlistsongs: {
-      1: {
-        id: 1,
-        playlist_id: 1,
-        song_id: 1
-      }
-      2: {
-        id: 2,
-        playlist_id: 1,
-        song_id: 2
-      }
-    },
-    followers: {
-      1: {
-        id: 1,
-        playlist_id: 1,
-        user_id: 1
-      },
-      2: {
-        id: 2,
-        playlist_id: 1,
-        user_id: 2
-      }
-    }
+    
   },
   ui: {
     loading: true/false,

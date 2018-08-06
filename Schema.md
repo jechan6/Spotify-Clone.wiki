@@ -17,16 +17,29 @@ Song:
 |----------------|-----------|-----------------------|
 | id             | integer   | not null, primary key |
 | title          | string    | not null              |
-| artist         | string    | not null              |
-| album_id       | integer   | null                  |
+| artist_id      | string    | not null              |
+| album_id       | integer   | null,indexed          |
+| song_url       | string    | not null              |
 
-Albums:
+Song:
 
 | column name    | data type | details               |
 |----------------|-----------|-----------------------|
 | id             | integer   | not null, primary key |
 | title          | string    | not null              |
-| artist         | string    | not null              |
+| artist_id      | string    | not null              |
+| album_id       | integer   | null,indexed          |
+| song_url       | string    | not null              |
+
+Artists:
+
+| column name    | data type | details               |
+|----------------|-----------|-----------------------|
+| id             | integer   | not null, primary key |
+| title          | string    | not null              |
+| artist_id      | string    | not null              |
+| image_url      | string    |                       |
+
 
 Playlist:
 
@@ -34,6 +47,7 @@ Playlist:
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | title       | string    | not null              |
+| creator_id  | integer   | not null              |
 
 PlaylistSongs:
 
@@ -50,3 +64,11 @@ Followers:
 | id          | integer   | not null, primary key |
 | playlist_id | integer   | not null              |
 | user_id     | integer   | not null              |
+
+Features : 
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| song_id     | integer   | not null,index        |
+| artist_id   | integer   | not null,index        |

@@ -16,13 +16,21 @@
     songs: {
       1: {
         id: 1,
-        title: "KiKi Do you love me",
-        artist: "drake"
+        title: "In my feelings",
+        artist: "drake",
+        album_id: 1
       },
       2: {
         id: 2,
         title: "OTW",
         artist: "Khalid"
+      }
+    },
+    albums: {
+      1: {
+        id: 1,
+        title: "Drake's new album",
+        artist: "Drake"
       }
     },
     playlist: {

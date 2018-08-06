@@ -11,7 +11,7 @@
 
 Index: username, session_token, unique
 
-Song:
+# Song:
 
 | column name    | data type | details               |
 |----------------|-----------|-----------------------|
@@ -21,7 +21,7 @@ Song:
 | album_id       | integer   | null,indexed          |
 | song_url       | string    | not null              |
 
-Albums:
+# Albums:
 
 | column name    | data type | details               |
 |----------------|-----------|-----------------------|
@@ -31,7 +31,7 @@ Albums:
 | year           | integer   | null,indexed          |
 | image_url      | string    | not null              |
 
-FavoriteAlbums:
+# FavoriteAlbums:
 
 | column name    | data type | details               |
 |----------------|-----------|-----------------------|
@@ -39,7 +39,7 @@ FavoriteAlbums:
 | user_id        | integer   | not null  indexed     |
 | album_id       | integer   | not null, indexed     |
 
-Artists:
+# Artists:
 
 | column name    | data type | details               |
 |----------------|-----------|-----------------------|
@@ -49,7 +49,7 @@ Artists:
 | image_url      | string    |                       |
 
 
-Playlist:
+# Playlist:
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
@@ -57,7 +57,7 @@ Playlist:
 | title       | string    | not null              |
 | creator_id  | integer   | not null              |
 
-PlaylistSongs:
+# PlaylistSongs:
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
@@ -65,7 +65,7 @@ PlaylistSongs:
 | playlist_id | integer   | not null              |
 | song_id     | integer   | not null              |
 
-Followers:
+# Followers:
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
@@ -73,7 +73,7 @@ Followers:
 | playlist_id | integer   | not null              |
 | user_id     | integer   | not null              |
 
-Features : 
+# Features : 
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|

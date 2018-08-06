@@ -13,7 +13,8 @@
         id: 2,
         username: "chan"
         img_url: "imgur.com",
-        playlist_ids: [1,2]
+        playlist_ids: [1,2],
+        favorite_albums: []
       }
     },
     songs: {
@@ -21,12 +22,18 @@
         id: 1,
         title: "In my feelings",
         artist: "drake",
+        features: [1,2],
+        song_url: 'google.com'
         album_id: 1
       },
       2: {
         id: 2,
         title: "OTW",
-        artist: "Khalid"
+        features: "",
+        artist: "Khalid",
+        features: [],
+        song_url: 'google.com'
+        album_id: 1
       }
     },
     albums: {

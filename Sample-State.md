@@ -4,6 +4,7 @@
     users: {
       1: {
         id: 1,
+        name: "Jeffrey Chan"
         username: "jeff_chan"
         img_url: "google.com",
         playlist_ids: [1,2],
@@ -12,6 +13,7 @@
       },
       2: {
         id: 2,
+        name: "Jeff Chan"
         username: "chan"
         img_url: "imgur.com",
         playlist_ids: [1,2],
